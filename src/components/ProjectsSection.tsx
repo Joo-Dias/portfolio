@@ -4,14 +4,14 @@ const projects = [
     {
         number: "01",
         featured: true,
-        title: "Pipeline de Análise de Dados — E-Commerce",
-        tags: ["Python", "Pandas", "SQL", "Tableau"],
+        title: "Dashboard com os principais KPIs da Operação - Transporte Ágil",
+        tags: ["Power BI", "DAX", "Power Query"],
         description:
-            "Pipeline completo de análise de dados de e-commerce: ingestão, limpeza, transformação e visualização. Dashboards interativos revelando padrões de compra e segmentação de clientes.",
+            "Dashboard interativo dividido em 4 partes: Visão geral, Carteira do cliente, Financeiro e Motoristas. Tendo o principal foco mostrar todos os dados da operação e perfurar o cliente.",
         problem:
-            "Empresas perdem receita por não entender o comportamento de compra dos clientes — dados fragmentados e sem análise estruturada.",
+            "A Empresa Transporte Ágil precisava saber os principais dados da operação para ter uma tomada de decisão estratégica.",
         solution:
-            "Construí um pipeline ETL com Python e SQL, criei modelos de segmentação com Scikit-learn e dashboards no Tableau para decisões data-driven.",
+            "Transformei os dados de maneira eficaz e realizei a modelagem em Snowflake, além do dashboard interativo com todas as informações necessárias. ",
         badge: "Data Analytics",
     },
     {
