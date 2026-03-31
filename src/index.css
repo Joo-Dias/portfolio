@@ -1,0 +1,151 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 40 23% 95%;
+    --foreground: 220 20% 10%;
+
+    --card: 40 20% 92%;
+    --card-foreground: 220 20% 10%;
+
+    --popover: 40 23% 95%;
+    --popover-foreground: 220 20% 10%;
+
+    --primary: 174 100% 40%;
+    --primary-foreground: 220 20% 10%;
+
+    --secondary: 40 15% 88%;
+    --secondary-foreground: 220 20% 10%;
+
+    --muted: 40 15% 88%;
+    --muted-foreground: 220 10% 40%;
+
+    --accent: 174 100% 40%;
+    --accent-foreground: 220 20% 10%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 220 20% 10%;
+    --input: 220 20% 10%;
+    --ring: 174 100% 40%;
+
+    --radius: 0px;
+
+    --sidebar-background: 40 23% 95%;
+    --sidebar-foreground: 220 20% 10%;
+    --sidebar-primary: 174 100% 40%;
+    --sidebar-primary-foreground: 220 20% 10%;
+    --sidebar-accent: 40 15% 88%;
+    --sidebar-accent-foreground: 220 20% 10%;
+    --sidebar-border: 220 20% 10%;
+    --sidebar-ring: 174 100% 40%;
+
+    --font-heading: 'JetBrains Mono', monospace;
+    --font-body: 'Space Grotesk', sans-serif;
+
+    --shadow-brutal: 4px 4px 0px hsl(220 20% 10%);
+    --shadow-brutal-lg: 6px 6px 0px hsl(220 20% 10%);
+    --shadow-brutal-hover: 2px 2px 0px hsl(220 20% 10%);
+  }
+
+  .dark {
+    --background: 220 20% 8%;
+    --foreground: 40 23% 95%;
+
+    --card: 220 18% 13%;
+    --card-foreground: 40 23% 95%;
+
+    --popover: 220 20% 8%;
+    --popover-foreground: 40 23% 95%;
+
+    --primary: 174 100% 45%;
+    --primary-foreground: 220 20% 8%;
+
+    --secondary: 220 15% 18%;
+    --secondary-foreground: 40 23% 95%;
+
+    --muted: 220 15% 18%;
+    --muted-foreground: 40 10% 60%;
+
+    --accent: 174 100% 45%;
+    --accent-foreground: 220 20% 8%;
+
+    --destructive: 0 62% 30%;
+    --destructive-foreground: 40 23% 95%;
+
+    --border: 40 23% 85%;
+    --input: 40 23% 85%;
+    --ring: 174 100% 45%;
+
+    --shadow-brutal: 4px 4px 0px hsl(40 23% 85%);
+    --shadow-brutal-lg: 6px 6px 0px hsl(40 23% 85%);
+    --shadow-brutal-hover: 2px 2px 0px hsl(40 23% 85%);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-body;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+  }
+}
+
+@layer components {
+  .brutal-border {
+    @apply border-2 border-foreground;
+  }
+
+  .brutal-shadow {
+    box-shadow: var(--shadow-brutal);
+  }
+
+  .brutal-shadow-lg {
+    box-shadow: var(--shadow-brutal-lg);
+  }
+
+  .brutal-card {
+    @apply border-2 border-foreground p-6;
+    box-shadow: var(--shadow-brutal);
+    transition: box-shadow 0.15s, transform 0.15s;
+  }
+
+  .brutal-card:hover {
+    box-shadow: var(--shadow-brutal-hover);
+    transform: translate(2px, 2px);
+  }
+
+  .section-number {
+    @apply text-8xl font-bold opacity-10 font-heading select-none;
+  }
+
+  .tag {
+    @apply px-3 py-1 text-sm font-heading border-2 border-foreground bg-secondary;
+  }
+
+  .tag-accent {
+    @apply px-3 py-1 text-sm font-heading border-2 border-foreground bg-primary text-primary-foreground font-semibold;
+  }
+
+  .marquee-track {
+    display: flex;
+    animation: marquee 30s linear infinite;
+    width: max-content;
+  }
+
+  @keyframes marquee {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+  }
+}
